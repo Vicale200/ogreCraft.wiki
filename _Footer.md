@@ -1,0 +1,1 @@
+**WARNING** Most of the mentioned features are in 1.19.3 version.  

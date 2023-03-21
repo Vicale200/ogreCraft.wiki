@@ -7,5 +7,7 @@ This mod has a lot of features related to ogres and them can interact with you. 
 [**ENTITIES**](https://github.com/Vicale200/ogreCraft/wiki/Entities)
 
 [**STRUCTURES**](https://github.com/Vicale200/ogreCraft/wiki/Structures)
+
+[**WEAPONS**](https://github.com/Vicale200/ogreCraft/wiki/Weapons)
        
 This page isn't finished :c

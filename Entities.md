@@ -45,6 +45,10 @@ This ogre will be sitting at the center of cave villages. His skin has 2 groups 
 
 ### Warrior Cave Ogre
 
+## Special Ogres
+
+### Ice Ogre
+
 ## Warthogs
 
 ### Mutated warthog
